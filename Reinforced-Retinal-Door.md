@@ -1,0 +1,13 @@
+## Description
+
+The Reinforced Retinal Door opens when the owner looks into the retinal scanner located at the top of the door.
+
+
+## Recipe
+
+![Recipe](resources/reinforced_retinal_door.png)
+
+
+## Properties
+
+- Ownable: This is resistant to explosions, and can only be broken by the owner using the BlockRemover.
