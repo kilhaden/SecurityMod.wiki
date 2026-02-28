@@ -6,6 +6,8 @@
 - [Block Reinforcer](Block-Reinforcer)
 - [Block Remover](Block-Remover)
 - [Commands](Commands)
+- [Fake Lava Bucket](Fake-Lava-Bucket)
+- [Fake Water Bucket](Fake-Water-Bucket)
 - [Furnace Mine](Furnace-Mine)
 - [Invisible Hinge](Invisible-Hinge)
 - [Iron Stick](Iron-Stick)

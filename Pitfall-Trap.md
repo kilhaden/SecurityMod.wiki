@@ -23,4 +23,7 @@ The Pitfall Trap can be disguised as normal floor blocks, but stepping on it wil
 ![Recipe](resources/recipes/jungle_pitfall_trap.png)
 
 
+## Demo
+![Demo](resources/demos/pitfall_trap.gif)
+
 
