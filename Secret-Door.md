@@ -12,4 +12,9 @@ The Secret Door can be disguised between blocks.
 ![Recipe](resources/recipes/oak_secret_door.png)
 
 ## Demo
+### Stone Secret Door
 ![Demo](resources/demos/stone_secret_door.gif)
+### Cobblestone Secret Door
+![Demo cobblestone](resources/demos/cobblestone_secret_door.gif)
+### Oak Secret Door
+![Demo oak](resources/demos/oak_secret_door.gif)
