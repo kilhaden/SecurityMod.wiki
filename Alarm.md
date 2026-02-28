@@ -1,7 +1,7 @@
 
 ## Recipe
 
-![Recipe](resources/alarm.png)
+![Recipe](resources/recipes/alarm.png)
 
 
 ## Properties

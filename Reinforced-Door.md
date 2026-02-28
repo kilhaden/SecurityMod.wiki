@@ -5,7 +5,7 @@ The Reinforced Door can be opened unlocking a keypad placed next to it.
 
 ## Recipe
 
-![Recipe](resources/reinforced_door.png)
+![Recipe](resources/recipes/reinforced_door.png)
 
 
 ## Properties

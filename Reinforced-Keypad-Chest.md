@@ -7,9 +7,9 @@ If it's correct, the chest will open.
 
 ## Recipe
 
-![Recipe](resources/reinforced_keypad_chest.png)
+![Recipe](resources/recipes/reinforced_keypad_chest.png)
 
-![Recipe](resources/reinforced_keypad_chest_shapeless.png)
+![Recipe](resources/recipes/reinforced_keypad_chest_shapeless.png)
 
 
 ## Properties

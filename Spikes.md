@@ -4,8 +4,10 @@ Deals damage to any entity that touches it.
 
 ## Recipe
 
-![Recipe](resources/spikes.png)
+![Recipe](resources/recipes/spikes.png)
 
+## Demo
+![Demo](resources/demos/spikes.gif)
 
 
 

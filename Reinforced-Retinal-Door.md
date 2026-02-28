@@ -5,7 +5,7 @@ The Reinforced Retinal Door opens when the owner looks into the retinal scanner 
 
 ## Recipe
 
-![Recipe](resources/reinforced_retinal_door.png)
+![Recipe](resources/recipes/reinforced_retinal_door.png)
 
 
 ## Properties

@@ -4,7 +4,7 @@ The Retinal Scanner emits a 15-block redstone signal when its owner hovers the c
 
 ## Recipe
 
-![Recipe](resources/retinal_scanner.png)
+![Recipe](resources/recipes/retinal_scanner.png)
 
 
 ## Properties

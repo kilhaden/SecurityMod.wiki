@@ -5,8 +5,8 @@ The Reinforced Retinal Chest is used by right-clicking it, only the owner can op
 
 ## Recipe
 
-![Recipe](resources/reinforced_retinal_chest.png)
-![Recipe](resources/reinforced_retinal_chest_shapeless.png)
+![Recipe](resources/recipes/reinforced_retinal_chest.png)
+![Recipe](resources/recipes/reinforced_retinal_chest_shapeless.png)
 
 
 ## Properties

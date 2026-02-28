@@ -6,9 +6,15 @@ If it's correct, the keypad will emit redstone power for 3 seconds (Can be set w
 
 ## Recipe
 
-![Recipe](resources/keypad.png)
+![Recipe](resources/recipes/keypad.png)
 
 
 ## Properties
 
 - Ownable: This is resistant to explosions, and can only be broken by the owner using the BlockRemover.
+
+
+
+## Demo
+![Demo](resources/demos/keypad_door.gif)
+![Demo](resources/demos/keypad_redstone.gif)

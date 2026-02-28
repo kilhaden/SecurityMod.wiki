@@ -5,7 +5,7 @@ The owner can disable it by right-clicking on it.
 
 ## Recipe
 
-![Recipe](resources/sentry.png)
+![Recipe](resources/recipes/sentry.png)
 
 
 ## Properties

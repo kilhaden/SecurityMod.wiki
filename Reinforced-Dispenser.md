@@ -1,6 +1,6 @@
 ## Recipe
 
-![Recipe](resources/reinforced_dispenser.png)
+![Recipe](resources/recipes/reinforced_dispenser.png)
 
 
 ## Properties

@@ -1,6 +1,6 @@
 ## Recipe
 
-![Recipe](resources/reinforced_chest.png)
+![Recipe](resources/recipes/reinforced_chest.png)
 
 
 ## Properties
