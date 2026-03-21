@@ -12,7 +12,7 @@ If it's correct, the keypad will emit redstone power for 3 seconds (Can be set w
 ## Properties
 
 - Ownable: This is resistant to explosions, and can only be broken by the owner using the BlockRemover.
-
+- WireNetworkSignalEmitterDevice: Emits a signal through connected wires when unlocked.
 
 
 ## Demo

@@ -18,3 +18,11 @@ Unbans the recipe of the item that the user has in the main hand.
 ### `/security banlist`
 
 Shows the list of the recipes banned.
+
+### `/security clearAllWireConnections`
+
+Clears all the wire connection.
+
+### `/security clearAllWireConnectionsInChunk`
+
+Clears all the wire connection in the current players chunk. 

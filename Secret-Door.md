@@ -2,7 +2,6 @@
 
 The Secret Door can be disguised between blocks.
 
-
 ## Recipe
 
 ![Recipe](resources/recipes/stone_secret_door.png)
@@ -10,6 +9,9 @@ The Secret Door can be disguised between blocks.
 ![Recipe](resources/recipes/cobblestone_secret_door.png)
 
 ![Recipe](resources/recipes/oak_secret_door.png)
+
+## Properties
+- WireNetworkSignalReceiverDevice: It opens when it receives a signal through its connected wires.
 
 ## Demo
 ### Stone Secret Door
