@@ -27,6 +27,7 @@
 - [Fake Water Bucket](Fake-Water-Bucket)
 - [Invisible Hinge](Invisible-Hinge)
 - [Iron Stick](Iron-Stick)
+- [Key Panel](Key-Panel)
 - [Red Wire](Red-Wire)
 - [Wire Tool](Wire-Tool)
 

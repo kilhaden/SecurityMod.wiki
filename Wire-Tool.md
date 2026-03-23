@@ -9,3 +9,6 @@ just right-click on both blocks as you did when connecting them.
 ## Recipe
 
 ![Recipe](resources/recipes/wire_tool.png)
+
+## Demo
+![Demo](resources/demos/wire_tool.gif)

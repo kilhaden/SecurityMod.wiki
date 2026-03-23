@@ -11,6 +11,5 @@ Right-click a Security Camera while holding a [Camera Monitor](Camera-Monitor) i
 
 - Ownable: This is resistant to explosions, and can only be broken by the owner using the BlockRemover.
 
-
-
-
+## Demo
+![Demo](resources/demos/security_camera.gif)

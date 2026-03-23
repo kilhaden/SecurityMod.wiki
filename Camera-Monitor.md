@@ -8,3 +8,5 @@ To unlink a camera, open the Camera Monitor screen, then hold Shift and click th
 
 ![Recipe](resources/recipes/camera_monitor.png)
 
+## Demo
+![Demo](resources/demos/security_camera.gif)
