@@ -1,6 +1,6 @@
 ## Description
 
-With the Camera Monitor, you can view the previously linked [Security Camera](Security-Camera).
+With the Camera Monitor, you can view previously linked [Security Cameras](Security-Camera).
 Right-click a Security Camera while holding the Camera Monitor in your main hand to link it.
 To unlink a camera, open the Camera Monitor screen, then hold Shift and click the button of the camera you want to unlink.
 
