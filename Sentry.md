@@ -7,6 +7,7 @@ The owner can disable it by right-clicking on it.
 
 ![Recipe](resources/recipes/sentry.png)
 
+(Reinforced Dispenser and Reinforced Iron Block)
 
 ## Properties
 

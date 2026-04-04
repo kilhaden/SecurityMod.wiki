@@ -17,7 +17,7 @@ The level 1 reinforcer has 300 uses, level 2 has 3000 uses, and level 3 has unli
 
 ![Recipe](resources/recipes/block_reinforcer_lvl2.png)
 
-(Reinforced glass and reinforced diamond blocks)
+(Reinforced Glass and Reinforced Diamond Blocks)
  
 <br><br>
 
@@ -25,7 +25,7 @@ The level 1 reinforcer has 300 uses, level 2 has 3000 uses, and level 3 has unli
 
 ![Recipe](resources/recipes/block_reinforcer_lvl3.png)
 
-(Reinforced emerald block)
+(Reinforced Emerald Block)
 
 
 ## Demo
