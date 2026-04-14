@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.3
+- Added: Reinforced Lever and Reinforced Button.
+- Added: Retinal Scanner can now open Reinforced Doors.
+- Fixed: Orphan connections when a connected device is removed.
+- Fixed: Bug in the Block Reinforcer GUI where blocks placed in the input slot would disappear if the output slot was not empty.
+
 ## 0.1.2
 - Changed: The Retinal Scanner can now open Reinforced Doors.
 - Fixed: Previously, any user could use the wire tool. Now only the owner of the device can use it.

@@ -1,11 +1,11 @@
 # Security Wiki
 
 ## [Changelog](Changelog)
-### 0.1.2
-- Changed: The Retinal Scanner can now open Reinforced Doors.
-- Fixed: Previously, any user could use the wire tool. Now only the owner of the device can use it.
-- Fixed: Previously, any user could link a camera. Now only the owner can do so.
-- Added: Support for version 1.20.1.
+## 0.1.3
+- Added: Reinforced Lever and Reinforced Button.
+- Added: Retinal Scanner can now open Reinforced Doors.
+- Fixed: Orphan connections when a connected device is removed.
+- Fixed: Bug in the Block Reinforcer GUI where blocks placed in the input slot would disappear if the output slot was not empty.
 
 ## Blocks
 
@@ -14,10 +14,12 @@
 - [Keypad](Keypad)
 - [Mine](Mine)
 - [Pitfall Trap](Pitfall-Trap)
+- [Reinforced Button](Reinforced-Button)
 - [Reinforced Chest](Reinforced-Chest)
 - [Reinforced Dispenser](Reinforced-Dispenser)
 - [Reinforced Door](Reinforced-Door)
 - [Reinforced Keypad Chest](Reinforced-Keypad-Chest)
+- [Reinforced Lever](Reinforced-Lever)
 - [Reinforced Retinal Chest](Reinforced-Retinal-Chest)
 - [Reinforced Retinal Door](Reinforced-Retinal-Door)
 - [Retinal Scanner](Retinal-Scanner)
