@@ -1,3 +1,3 @@
 ## Recipe
 
-![Recipe](resources/recipes/invisible_hinge.png)
+![Recipe](resources/recipes/iron_stick.png)

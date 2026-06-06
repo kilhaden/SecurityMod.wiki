@@ -1,7 +1,7 @@
 ## Description
 
-A ranged entity that damages all other entities within its range except its owner. 
-The owner can disable it by right-clicking on it.
+A ranged entity that damages all entities in its range except its owner.
+The owner can enable/disable it by right-clicking on it.
 
 ## Recipe
 

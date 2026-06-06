@@ -1,8 +1,16 @@
 # Changelog
 
+## 0.1.4
+- Added: Coil and Tesla Coil
+- Added: Keycard
+- Added: Keycard Writer
+- Added: Keycard Reader and Access Block
+- Added: Remote Detonator
+- Added: Default config values file
+- Changed: Increased default Block Reinforcer Level 2 uses from 3000 to 4500.
+
 ## 0.1.3
 - Added: Reinforced Lever and Reinforced Button.
-- Added: Retinal Scanner can now open Reinforced Doors.
 - Fixed: Orphan connections when a connected device is removed.
 - Fixed: Bug in the Block Reinforcer GUI where blocks placed in the input slot would disappear if the output slot was not empty.
 

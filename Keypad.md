@@ -2,7 +2,7 @@
 
 The Keypad is used by right-clicking it, and introducing a numerical passcode. 
 Once the keycode is set, right-clicking the keypad will allow you to enter the code. 
-If it's correct, the keypad will emit redstone power for 3 seconds (Can be set with the config `keypadBlockAutolockTime`)
+When unlocked the keypad will emit redstone power for 3 seconds (Can be set with the config `keypadBlockAutolockTime`)
 
 ## Recipe
 

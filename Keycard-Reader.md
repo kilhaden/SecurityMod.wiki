@@ -1,0 +1,18 @@
+## Description
+
+The Keycard Reader can be configured by using a Keycard.
+The owner can right-click it to set the allowed access levels.
+
+When unlocked, the Keycard Reader will emit redstone power for 3 seconds (Can be set with the config `keypadBlockAutolockTime`)
+
+## Recipe
+
+![Recipe](resources/recipes/keycard_reader.png)
+
+(Reinforced Dispenser)
+
+
+## Properties
+
+- Ownable: This is resistant to explosions, and can only be broken by the owner using the BlockRemover.
+- WireNetworkSignalEmitterDevice: Emits a signal through connected wires when unlocked.

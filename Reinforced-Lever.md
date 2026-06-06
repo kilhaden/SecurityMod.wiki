@@ -2,6 +2,7 @@
 
 ![Recipe](resources/recipes/reinforced_lever.png)
 
+(Reinforced Cobblestone)
 
 ## Properties
 
