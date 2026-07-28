@@ -27,6 +27,24 @@ The level 1 reinforcer has 300 uses, level 2 has 4500 uses, and level 3 has unli
 
 (Reinforced Emerald Block)
 
+## Configs
+
+- `blockReinforcerLvl1Durability`
+  - **Description:** Block Reinforcer Level 1 durability
+  - **Type:** `int`
+  - **Default:** `300`
+
+
+- `blockReinforcerLvl2Durability`
+  - **Description:** Block Reinforcer Level 2 durability
+  - **Type:** `int`
+  - **Default:** `4500`
+
+
+- `highlightReinforcedBlocks`
+  - **Description:** Highlight reinforced blocks with a darker tint
+  - **Type:** `bool`
+  - **Default:** `false`
 
 ## Demo
 ![Demo](resources/demos/reinforcer.gif)

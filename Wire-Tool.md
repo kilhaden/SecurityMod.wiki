@@ -10,5 +10,13 @@ just right-click on both blocks as you did when connecting them.
 
 ![Recipe](resources/recipes/wire_tool.png)
 
+## Configs
+
+- `wireToolDurability`
+    - **Description:** Wire Tool durability
+    - **Type:** `int`
+    - **Default:** `300`
+
+
 ## Demo
 ![Demo](resources/demos/wire_tool.gif)

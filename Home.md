@@ -1,14 +1,19 @@
 # Security Wiki
 
 ## [Changelog](Changelog)
+## 0.1.5
+- Fixed: Reinforced Keypad Chest for version 1.20.1.
+
 ## 0.1.4
-- Added: Coil and Tesla Coil
-- Added: Keycard
-- Added: Keycard Writer
-- Added: Keycard Reader and Access Block
-- Added: Remote Detonator
-- Added: Default config values file
+- Added: Coil and Tesla Coil.
+- Added: Keycard.
+- Added: Keycard Writer.
+- Added: Keycard Reader and Access Block.
+- Added: Remote Detonator.
+- Added: Default config values file.
+- Added: Config to highlight reinforced blocks with a darker tint.
 - Changed: Increased default Block Reinforcer Level 2 uses from 3000 to 4500.
+- Changed: Sentry now attacks hostile mobs.
 
 
 ## Blocks

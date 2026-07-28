@@ -14,5 +14,19 @@ The owner can enable/disable it by right-clicking on it.
 - Ownable: This is resistant to explosions, and can only be broken by the owner using the BlockRemover.
 
 
+## Configs
+
+- `sentryAttacksPlayers`
+    - **Description:** Whether the Sentry attacks other players
+    - **Type:** `bool`
+    - **Default:** `true`
+
+
+- `sentryAttacksHostileMobs`
+  - **Description:** Whether the Sentry attacks hostile mobs
+  - **Type:** `bool`
+  - **Default:** `true`
+
+
 
 
