@@ -1,19 +1,14 @@
 # Security Wiki
 
 ## [Changelog](Changelog)
-## 0.1.5
-- Fixed: Reinforced Keypad Chest for version 1.20.1.
-
-## 0.1.4
-- Added: Coil and Tesla Coil.
-- Added: Keycard.
-- Added: Keycard Writer.
-- Added: Keycard Reader and Access Block.
-- Added: Remote Detonator.
-- Added: Default config values file.
-- Added: Config to highlight reinforced blocks with a darker tint.
-- Changed: Increased default Block Reinforcer Level 2 uses from 3000 to 4500.
-- Changed: Sentry now attacks hostile mobs.
+## 0.1.6
+- Added: Large Reinforced Chests, Large Reinforced Keypad Chests and Large Reinforced Retinal Chests.
+- Added: Terracotta and Concrete can now be reinforced.
+- Added: Reinforced Trapdoor.
+- Changed: Reinforced Levers and Reinforced Buttons can now open Reinforced Doors and Reinforced Trapdoors.
+- Changed: Keypads can now be placed facing up or down.
+- Fixed: Ctrl + click on items in Reinforced Chests now transfers items to the first slot instead of the last one.
+- Fixed: Transparency issues with the Pitfall Trap and Reinforced Door models.
 
 
 ## Blocks
@@ -33,6 +28,7 @@
 - [Reinforced Lever](Reinforced-Lever)
 - [Reinforced Retinal Chest](Reinforced-Retinal-Chest)
 - [Reinforced Retinal Door](Reinforced-Retinal-Door)
+- [Reinforced Trapdoor](Reinforced-Trapdoor)
 - [Remote Detonator](Remote-Detonator)
 - [Retinal Scanner](Retinal-Scanner)
 - [Secret Door](Secret-Door)
