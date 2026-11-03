@@ -1,6 +1,9 @@
 # Security Wiki
 
 ## [Changelog](Changelog)
+## 0.1.7
+- Fixed: Reinforced Keypad Chest.
+
 ## 0.1.6
 - Added: Large Reinforced Chests, Large Reinforced Keypad Chests and Large Reinforced Retinal Chests.
 - Added: Terracotta and Concrete can now be reinforced.
