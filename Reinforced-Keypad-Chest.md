@@ -1,6 +1,6 @@
 ## Description
 
-The Reinforced Keypad Chest is used by right-clicking it, and introducing a numerical passcode.
+The Reinforced Keypad Chest is used by right-clicking it and entering a numerical passcode.
 Once the keycode is set, right-clicking the keypad will allow you to enter the code.
 If it's correct, the chest will open.
 

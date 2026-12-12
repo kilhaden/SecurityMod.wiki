@@ -1,6 +1,9 @@
 ## Description
 The Access Block can be used like a [Keypad](Keypad) or like a [Keycard Reader](Keycard-Reader).
-When unlocked will emit redstone power for 3 seconds (Can be set with the config `keypadBlockAutolockTime`)
+Its code is set to the first code entered or the code of the first Keycard used on it.
+When unlocked, it will emit redstone power for 3 seconds (Can be set with the config `keypadBlockAutolockTime`)
+
+It also opens the [Reinforced Doors](Reinforced-Door) and [Reinforced Trapdoors](Reinforced-Trapdoor) of the same owner next to it.
 
 
 ## Recipe

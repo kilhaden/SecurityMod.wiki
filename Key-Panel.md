@@ -1,6 +1,6 @@
 ## Description
 
-The KeyPanel is used to craft a [Keypad](Keypad).
+The Key Panel is used to craft a [Keypad](Keypad), a [Keycard Writer](Keycard-Writer) and a [Reinforced Keypad Chest](Reinforced-Keypad-Chest).
 
 ## Recipe
 

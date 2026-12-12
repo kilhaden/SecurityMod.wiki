@@ -1,6 +1,7 @@
 # Commands
 
-The access level required to use these commands can be configured in the config file with the config `requiredPermissionLevelToBanRecipes`.
+The access level required to use `ban`, `unban` and `banlist` can be configured with the config `requiredPermissionLevelToBanRecipes`, 
+and the one for `clearAllWireConnections` and `clearAllWireConnectionsInChunk` with `requiredPermissionLevelToClearAllWireConnections`.
 
 ### `/security ban [<itemId>]`
 
@@ -21,8 +22,14 @@ Shows the list of the recipes banned.
 
 ### `/security clearAllWireConnections`
 
-Clears all the wire connection.
+Clears all the wire connections.
 
 ### `/security clearAllWireConnectionsInChunk`
 
-Clears all the wire connection in the current players chunk. 
+Clears all the wire connections in the current player's chunk. 
+
+### `/security reload`
+
+Reloads the config file (`config/security.json5`) without restarting. Requires permission level 2, like the vanilla `/reload`.
+
+The new values apply at once and are sent to the connected players.

@@ -1,9 +1,11 @@
 ## Description
 
-The Keycard Reader can be configured by using a Keycard.
+The Keycard Reader can be configured by using a Keycard. The first Keycard used on it sets its code.
 The owner can right-click it to set the allowed access levels.
 
 When unlocked, the Keycard Reader will emit redstone power for 3 seconds (Can be set with the config `keypadBlockAutolockTime`)
+
+It also opens the [Reinforced Doors](Reinforced-Door) and [Reinforced Trapdoors](Reinforced-Trapdoor) of the same owner next to it.
 
 ## Recipe
 

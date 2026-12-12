@@ -1,7 +1,8 @@
 ## Description
 
-The Retinal Scanner emits a 15-block redstone signal when its owner hovers the cursor over its center from any visible angle within 5 blocks distance (default).
-You can also open and close a [Reinforced Door](Reinforced-Door) if you place it next to it.
+The Retinal Scanner emits a 15-block redstone signal when its owner looks at its center from within 5 blocks, from any angle as long as it is visible (default range).
+You can also use it to open and close an adjacent [Reinforced Door](Reinforced-Door).
+Each look toggles it, look away and then look at it again to toggle it back.
 
 ## Recipe
 
@@ -11,3 +12,4 @@ You can also open and close a [Reinforced Door](Reinforced-Door) if you place it
 ## Properties
 
 - Ownable: This is resistant to explosions, and can only be broken by the owner using the BlockRemover.
+- WireNetworkSignalEmitterDevice: Emits a signal through connected wires when unlocked.

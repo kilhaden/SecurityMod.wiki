@@ -1,6 +1,7 @@
 ## Description
 
-The Reinforced Door can be opened unlocking a keypad placed next to it.
+The Reinforced Door can be opened with a Keypad, Keycard Reader, Access Block, Retinal Scanner, Reinforced Lever or Reinforced Button of the same owner placed next to it.
+It stays open as long as any of these devices or its wire is active.
 
 
 ## Recipe

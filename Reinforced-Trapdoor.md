@@ -1,8 +1,7 @@
 ## Description
 
-The Reinforced Trapdoor can be opened unlocking a keypad placed next to it.
-
-
+The Reinforced Trapdoor can be opened by placing a Keypad, Keycard Reader, Access Block, Retinal Scanner, Reinforced Lever or Reinforced Button owned by the same player next to it.
+It stays open as long as any of these devices or its wire is active.
 ## Recipe
 
 ![Recipe](resources/recipes/reinforced_trapdoor.png)

@@ -1,8 +1,10 @@
 ## Description
 
-The Keypad is used by right-clicking it, and introducing a numerical passcode. 
-Once the keycode is set, right-clicking the keypad will allow you to enter the code. 
+The Keypad is used by right-clicking it, and entering a numerical passcode. 
+Once the keycode is set, right-clicking the keypad will allow you to enter the code.
 When unlocked the keypad will emit redstone power for 3 seconds (Can be set with the config `keypadBlockAutolockTime`)
+
+It also opens the [Reinforced Doors](Reinforced-Door) and [Reinforced Trapdoors](Reinforced-Trapdoor) of the same owner next to it.
 
 ## Recipe
 
